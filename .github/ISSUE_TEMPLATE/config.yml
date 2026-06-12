@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/vaultpam/.github/security/advisories/new
+    about: "Do not open public issues for security vulnerabilities. Use private reporting."
+  - name: VaultPAM Documentation
+    url: https://vaultpam.com/docs
+    about: Check the documentation for answers first.

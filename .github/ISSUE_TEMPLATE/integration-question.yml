@@ -1,0 +1,57 @@
+name: Integration Question
+description: Ask a question about integrating with the VaultPAM API
+labels: ["integration-question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask your integration question here. For faster help, check the [VaultPAM Documentation](https://vaultpam.com/docs) first.
+        
+        **Security issue?** Please use [private vulnerability reporting](https://github.com/vaultpam/.github/security/advisories/new) instead of opening a public issue.
+
+  - type: dropdown
+    id: integration-type
+    attributes:
+      label: What are you integrating?
+      options:
+        - REST API (direct API calls)
+        - Helm chart (self-hosted operator)
+        - Connector / Gateway agent
+        - Single Sign-On (SAML / OIDC)
+        - SIEM / audit log export
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: api-endpoint
+    attributes:
+      label: API endpoint or feature involved (if applicable)
+      placeholder: e.g., /api/v1/sessions, Connector enrollment, SSO configuration
+    validations:
+      required: false
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Describe what you are trying to do and what is not working or unclear.
+      placeholder: I am trying to... but I am getting... / I am not sure how to...
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-tried
+    attributes:
+      label: What have you tried?
+      description: Share what you have already attempted, including any error messages.
+    validations:
+      required: false
+
+  - type: input
+    id: vaultpam-version
+    attributes:
+      label: VaultPAM version
+      placeholder: e.g., 2026.06.11
+    validations:
+      required: false

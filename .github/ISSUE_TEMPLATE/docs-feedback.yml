@@ -1,0 +1,59 @@
+name: Documentation Feedback
+description: Report an issue or suggest improvement for VaultPAM documentation
+labels: ["docs-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve VaultPAM documentation.
+        
+        **Security issue?** Please use [private vulnerability reporting](https://github.com/vaultpam/.github/security/advisories/new) instead.
+
+  - type: input
+    id: page-url
+    attributes:
+      label: Documentation page URL
+      description: URL of the page with the issue (e.g., https://vaultpam.com/docs/getting-started)
+      placeholder: https://vaultpam.com/docs/...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feedback-type
+    attributes:
+      label: What kind of issue is this?
+      options:
+        - Information is incorrect
+        - Information is missing
+        - Information is unclear or confusing
+        - Code example does not work
+        - Broken link
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-is-wrong
+    attributes:
+      label: What is wrong or missing?
+      description: Describe what the documentation says (or does not say) that is incorrect or missing.
+      placeholder: The documentation says X but actually it should be Y...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-content
+    attributes:
+      label: What should it say instead?
+      description: How should the documentation be improved?
+      placeholder: It should say / show / explain...
+    validations:
+      required: false
+
+  - type: input
+    id: vaultpam-version
+    attributes:
+      label: VaultPAM version (if applicable)
+      placeholder: e.g., 2026.06.11
+    validations:
+      required: false
